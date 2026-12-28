@@ -12,7 +12,8 @@
   "downloads": 12934,
   "uniqueDownloads": 2493,
   "endorsements": 55,
-  "available": true,
+  "available": false,
   "pictureUrl": "https://staticdelivery.nexusmods.com/mods/100/images/59119/59119-1779923629-832902445.png",
-  "nexusCategory": "Models and Textures"
+  "nexusCategory": "Models and Textures",
+  "error": "Error: Invalid Nexus metadata: missing picture_url field"
 }
