@@ -18,6 +18,25 @@ map_exterior_edits:
 draft: false
 events: []
 picture_url: "https://staticdelivery.nexusmods.com/mods/100/images/61280/61280-1797269073-362488420.png"
+components:
+  - id: "alternative-house-placement-version"
+    name: "Alternative House Placement Version"
+    type: "variant"
+    plugins:
+      - "PelagiadCart418v1_5 Alternative Placement.ESP"
+    relations: []
+    map_locations:
+      - "Pelagiad, Eriphon Kthinisius's House"
+    map_exterior_edits:
+      - cell: "-1, -7"
+        landscape: true
+        references: 19
+    notes: "An alternative version with the NPC residence moved to avoid conflicts with other mods."
+map_location_changes:
+  - cell: "Pelagiad, Eriphon Kthinisius's House"
+    mode: "variant"
+    plugin: "PelagiadCart418v1_5 Alternative Placement.ESP"
+    component: "alternative-house-placement-version"
 ---
 > The main purpose of this mod is to provide travel service from and to Pelagiad. A new NPC, Eriphon Kthinisius, offers his guar cart to take you to Balmora, Seyda Neen, Vivec or Ebonheart.
 >
