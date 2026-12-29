@@ -10,5 +10,11 @@ mod_added: true
 mod_added_by: "scum-and-villainy-a-hla-oad-overhaul"
 draft: false
 region: "Bitter Coast"
+location_variants:
+  - mod: "the-vvardenfell-project"
+    plugin: "TVP.esp"
+    x: -46891
+    "y": -35932
+    region: "Bitter Coast"
 ---
 New NPC Residence in Hla Oad.

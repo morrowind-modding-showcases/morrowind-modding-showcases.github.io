@@ -10,5 +10,11 @@ level: 16.5
 mod_added: true
 mod_added_by: "wrack-and-ruin-a-gnaar-mok-overhaul"
 draft: false
+location_variants:
+  - mod: "the-vvardenfell-project"
+    plugin: "TVP.esp"
+    x: -59646
+    "y": 25300
+    region: "Bitter Coast"
 ---
 New NPC residence in Gnaar Mok.
