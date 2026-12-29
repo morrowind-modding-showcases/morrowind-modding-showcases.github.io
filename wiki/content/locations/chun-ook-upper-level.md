@@ -16,5 +16,10 @@ location_variants:
     x: 21084
     "y": -103218
     region: "Ascadian Isles"
+  - mod: "eso-firemoth-alt-start-restoration-edition"
+    plugin: "ESO Firemoth Alt Start.ESP"
+    x: 20095
+    "y": -103213
+    region: "Ascadian Isles"
 ---
 Vanilla Location, Upper Level of the Chun-Ook.
