@@ -26,5 +26,21 @@ additional_entrances:
     "y": -15843
     level: 16.5
     region: "West Gash"
+location_variants:
+  - mod: "balmora-lighthouse"
+    plugin: "MO Balmora Lighthouse 2.ESP"
+    x: -23184
+    "y": -18953
+    region: "West Gash"
+    entrances:
+      - x: -24349
+        "y": -19229
+        region: "West Gash"
+      - x: -24986
+        "y": -19731
+        region: "West Gash"
+      - x: -24737
+        "y": -19569
+        region: "West Gash"
 ---
 Potential player home in Balmora.
