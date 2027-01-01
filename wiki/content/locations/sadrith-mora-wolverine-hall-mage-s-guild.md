@@ -31,5 +31,14 @@ location_variants:
       - x: 149489
         "y": 28774
         region: "Azura's Coast"
+  - mod: "wolverine-hall-overhaul-overhauled-overhauled-again"
+    plugin: "Wolverine Hall Overhaul.ESP"
+    x: 149844
+    "y": 28596
+    region: "Azura's Coast"
+    entrances:
+      - x: 149489
+        "y": 28774
+        region: "Azura's Coast"
 ---
 The Mages Guild in Wolverine Hall. This is a vanilla interior.

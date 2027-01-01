@@ -34,5 +34,17 @@ location_variants:
       - x: 148590
         "y": 29265
         region: "Azura's Coast"
+  - mod: "wolverine-hall-overhaul-overhauled-overhauled-again"
+    plugin: "Wolverine Hall Overhaul.ESP"
+    x: 148472
+    "y": 29030
+    region: "Azura's Coast"
+    entrances:
+      - x: 148144
+        "y": 28903
+        region: "Azura's Coast"
+      - x: 148590
+        "y": 29265
+        region: "Azura's Coast"
 ---
 The Wolverine Hall Fighters Guild. This is a vanilla interior.

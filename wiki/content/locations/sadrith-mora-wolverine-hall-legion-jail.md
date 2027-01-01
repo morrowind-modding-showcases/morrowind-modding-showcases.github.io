@@ -16,5 +16,10 @@ location_variants:
     x: 148120
     "y": 28464
     region: "Azura's Coast"
+  - mod: "wolverine-hall-overhaul-overhauled-overhauled-again"
+    plugin: "Wolverine Hall Overhaul.ESP"
+    x: 148120
+    "y": 28464
+    region: "Azura's Coast"
 ---
 The Legion Jail in Wolverine Hall. Originally added by Wolverine Hall Overhaul.
