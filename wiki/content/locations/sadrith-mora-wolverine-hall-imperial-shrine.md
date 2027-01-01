@@ -16,5 +16,10 @@ location_variants:
     x: 148128
     "y": 28356
     region: "Azura's Coast"
+  - mod: "wolverine-hall-overhaul-overhauled-overhauled-again"
+    plugin: "Wolverine Hall Overhaul.ESP"
+    x: 148128
+    "y": 28356
+    region: "Azura's Coast"
 ---
 The Imperial Shrine in Wolverine Hall. This is a vanilla interior.
