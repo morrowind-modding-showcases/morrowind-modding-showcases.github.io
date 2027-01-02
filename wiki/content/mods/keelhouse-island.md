@@ -11,16 +11,16 @@ map_locations:
 map_exterior_edits:
   - cell: "1, -14"
     landscape: true
-    references: 434
+    references: 868
   - cell: "1, -15"
     landscape: false
-    references: 83
+    references: 166
 draft: false
 events: []
 picture_url: "https://staticdelivery.nexusmods.com/mods/100/images/60658/60658-1792280086-11521387.jpg"
 map_location_changes:
   - cell: "Keelhouse"
-    mode: "variant"
+    mode: "entrance"
     plugin: "MO Keel Island 1.1.ESP"
 ---
 > Adds a player house on one of the island near Ebonheart. Works with Morrowind and OpenMW.
