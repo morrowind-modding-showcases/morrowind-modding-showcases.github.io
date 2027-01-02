@@ -11,16 +11,16 @@ map_locations:
 map_exterior_edits:
   - cell: "-3, -3"
     landscape: false
-    references: 146
+    references: 292
   - cell: "-4, -3"
     landscape: false
-    references: 26
+    references: 52
 draft: false
 events: []
 picture_url: "https://staticdelivery.nexusmods.com/mods/100/images/43103/43103-1624668992-826795565.jpeg"
 map_location_changes:
   - cell: "Balmora Lighthouse"
-    mode: "variant"
+    mode: "entrance"
     plugin: "MO Balmora Lighthouse 2.ESP"
 ---
 > This mod adds a free player house of your very own in Balmora. Compatible with Beautiful Cities of Morrowind and Morrowind Rebirth.
